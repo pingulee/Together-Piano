@@ -42,22 +42,21 @@
   gap: 10px;
 }
 
-.header-container {
+.header {
   display: grid;
   background-color: #222120;
-  text-align: center;
   border-radius: 5px;
   grid-template-rows: 10% 80% 10%;
 }
 
-.header-logo {
+.logo {
   display: flex;
   background-color: #222120;
   justify-content: center;
   align-items: center;
 }
 
-.header-menu {
+.menu {
   display: flex;
   flex-direction: column;
   background-color: #222120;
@@ -71,24 +70,11 @@
   align-items: center;
 }
 
-.main-container {
+.main {
   display: grid;
   background-color: #222120;
   border-radius: 5px;
-  width: 100%;
-  height: 100%;
-}
-
-.piano-setting {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  width: 100%;
-}
-
-.piano-setting-volume {
-  background-color: red;
+  grid-template-rows: 10% 80% 10%;
 }
 
 .piano-keyboard {
@@ -96,11 +82,18 @@
   width: 100%;
 }
 
+.piano-setting {
+}
+
+.piano-setting-volume {
+  background-color: red;
+}
+
 .white-key {
   width: 25%;
   height: 100%;
   background-color: #ffffff;
-  border: 2px solid #24272e;
+  border: 1px solid #24272e;
   cursor: pointer;
   box-sizing: border-box;
   border-radius: 0 0 5px 5px;
@@ -127,25 +120,20 @@
   background-color: #24272e;
 }
 
-.chat-container {
+.chat {
+  display: grid;
   background-color: #222120;
   border-radius: 5px;
-  width: 100%;
-  height: 100%;
+  grid-template-rows: 10% 75% 15%;
 }
 
 .chat-output {
-  height: 80%;
 }
 
 .chat-input {
-  height: 10%;
-  padding: 10px;
 }
 
 .chat-area {
-  width: 100%;
-  height: 100%;
   background-color: #2a2928;
   resize: none;
   border: none;
