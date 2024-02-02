@@ -1,7 +1,8 @@
 import mongoose from 'mongoose';
 
 // MongoDB 연결 URI
-const uri = 'mongodb+srv://USER:PASSWORD@HOST/';
+const uri =
+  'mongodb+srv://USER:PASSWORD@HOST/togetherpiano';
 
 export const connectDatabase = async () => {
   try {
