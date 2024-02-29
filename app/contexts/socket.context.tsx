@@ -8,7 +8,7 @@ interface SocketProviderProps {
 }
 
 export const SocketProvider: React.FC<SocketProviderProps> = ({ children }) => {
-  const socket: Socket = io('192.168.100.83:3000');
+  const socket: Socket = io('localhost');
 
   return (
     <SocketContext.Provider value={socket}>{children}</SocketContext.Provider>

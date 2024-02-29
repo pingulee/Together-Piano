@@ -32,7 +32,7 @@ export default function Chat() {
   const [showUserList, setShowUserList] = useState(false);
 
   useEffect(() => {
-    socketRef.current = io('192.168.100.83:3000', {
+    socketRef.current = io('localhost', {
       query: { name },
     });
 
